@@ -1,0 +1,13 @@
+{
+  "name": "phaser-2d-web-game-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal Phaser 3 starter with a movable square player.",
+  "scripts": {
+    "start": "npx http-server . -p 8080"
+  },
+  "dependencies": {
+    "phaser": "^3.90.0"
+  }
+}
+
